@@ -44,3 +44,40 @@
   transition: transform 150ms ease-out;
   will-change: transform;
 }
+
+/* GCF HERO LOGO — SIZE OVERRIDE */
+
+.hero-art.gcf-3d-logo {
+  width: min(100%, 340px) !important;
+  max-width: 340px !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  min-height: 0 !important;
+  margin: 0 auto;
+  padding: 0;
+  overflow: visible;
+  background: transparent;
+  border: none;
+  perspective: 1000px;
+}
+
+.gcf-3d-logo .gcf-3d-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 340px;
+  object-fit: contain;
+}
+
+/* Smaller screens */
+
+@media (max-width: 600px) {
+  .hero-art.gcf-3d-logo {
+    width: min(75vw, 240px) !important;
+    max-width: 240px !important;
+  }
+
+  .gcf-3d-logo .gcf-3d-image {
+    max-height: 240px;
+  }
+}

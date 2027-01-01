@@ -4,3 +4,43 @@
 @media(max-width:1050px){.main-nav{gap:11px}.nav-link{font-size:9px}.site-header{gap:15px}.sign-in{padding:9px}.hero{padding-left:6vw;padding-right:6vw}.hero-bottom{left:6vw;right:6vw}}
 @media(max-width:760px){.site-header{height:70px}.menu-toggle{display:block;margin-left:auto}.main-nav{display:none;position:absolute;top:69px;left:0;right:0;padding:18px 24px;background:#11140f;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.main-nav.open{display:flex}.nav-link{padding:12px 0;font-size:11px;border-bottom:1px solid #ffffff0b}.sign-in{font-size:9px}.hero{grid-template-columns:1fr;padding-top:70px;min-height:700px}.hero-art{height:270px;grid-row:1;margin-bottom:5px}.hero-copy{grid-row:2}.emblem{font-size:125px}.orbit{width:290px;height:145px}.orbit-two{width:330px;height:190px}.art-caption{bottom:5px}.hero h1{font-size:76px}.status-strip{grid-template-columns:repeat(2,1fr);padding:20px 24px;row-gap:18px}.content-section{padding:65px 24px}.section-heading{display:block}.section-heading>p{margin-top:18px}.empty-panel{align-items:flex-start;flex-wrap:wrap}.panel-tag{margin-left:70px}.tournament-callout{align-items:flex-start;flex-direction:column;padding:27px}.regulation-grid{grid-template-columns:1fr}.site-footer{justify-content:flex-start}.site-footer>span{width:100%}}
 @media(max-width:420px){.brand-name{font-size:8px}.brand-name strong{font-size:9px}.brand-mark{font-size:23px}.sign-in{padding:8px}.hero h1{font-size:65px}.empty-panel{gap:14px}.empty-symbol{width:38px;height:38px}.empty-panel h3{font-size:18px}.panel-tag{margin-left:52px}}
+
+/* GCF 3D LOGO EFFECT */
+
+.gcf-3d-logo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  overflow: visible;
+  background: transparent;
+  border: none;
+}
+
+.gcf-3d-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform 150ms ease-out;
+  filter: drop-shadow(0 25px 25px rgba(0, 0, 0, 0.35));
+}
+
+/* Header logo */
+
+.gcf-brand-3d {
+  perspective: 500px;
+  transform-style: preserve-3d;
+  overflow: visible;
+}
+
+.gcf-brand-3d img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 150ms ease-out;
+  will-change: transform;
+}

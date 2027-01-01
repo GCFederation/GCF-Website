@@ -57,3 +57,31 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 });
+
+
+// GCF HERO LOGO — GLOBAL CURSOR TRACKING
+document.addEventListener("DOMContentLoaded", () => {
+  const logo = document.querySelector(".gcf-3d-image");
+
+  if (!logo) return;
+
+  document.addEventListener("pointermove", (event) => {
+    const rect = logo.getBoundingClientRect();
+
+    const centerX = rect.left + rect.width / 2;
+    const centerY = rect.top + rect.height / 2;
+
+    const deltaX = (event.clientX - centerX) / (window.innerWidth / 2);
+    const deltaY = (event.clientY - centerY) / (window.innerHeight / 2);
+
+    const rotateY = Math.max(-25, Math.min(25, deltaX * 25));
+    const rotateX = Math.max(-25, Math.min(25, -deltaY * 25));
+
+    logo.style.transform = `
+      perspective(1000px)
+      rotateX(${rotateX}deg)
+      rotateY(${rotateY}deg)
+      scale(1.03)
+    `;
+  });
+});

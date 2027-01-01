@@ -1,0 +1,505 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>GCF — Competitive Rules</title>
+  <meta name="description" content="Official Gilla Competitive Federation competitive rules and match standards.">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- GCF Favicon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="./favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="./favicon_io/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./favicon_io/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./favicon_io/android-chrome-512x512.png">
+  <link rel="manifest" href="./favicon_io/site.webmanifest">
+
+  <style>
+    /* COMPETITIVE RULES PAGE */
+    .rules-page {
+      min-height: 100vh;
+      background: #090c0b;
+      color: #f2f5f2;
+      font-family: inherit;
+    }
+
+    .rules-page * {
+      box-sizing: border-box;
+    }
+
+    .rules-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 18px max(5%, calc((100% - 1200px) / 2));
+      border-bottom: 1px solid rgba(255,255,255,.09);
+      background: #0d1110;
+    }
+
+    .rules-brand {
+      color: #f4f7f4;
+      text-decoration: none;
+      font-weight: 800;
+      letter-spacing: .08em;
+      font-size: 14px;
+    }
+
+    .rules-brand span {
+      display: block;
+      color: #a5e832;
+      font-size: 11px;
+      letter-spacing: .2em;
+      margin-top: 3px;
+    }
+
+    .rules-back {
+      color: #b9c2bb;
+      text-decoration: none;
+      font-size: 13px;
+      transition: color .2s ease;
+    }
+
+    .rules-back:hover {
+      color: #a5e832;
+    }
+
+    .rules-container {
+      width: min(100% - 40px, 1000px);
+      margin: 0 auto;
+      padding: 75px 0 90px;
+    }
+
+    .rules-eyebrow {
+      color: #a5e832;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .rules-heading {
+      font-size: clamp(38px, 7vw, 66px);
+      line-height: .98;
+      letter-spacing: -.045em;
+      font-weight: 900;
+      margin: 0;
+      text-transform: uppercase;
+    }
+
+    .rules-heading span {
+      color: #a5e832;
+    }
+
+    .rules-intro {
+      max-width: 650px;
+      color: #aab4ad;
+      font-size: 15px;
+      line-height: 1.8;
+      margin: 24px 0 42px;
+    }
+
+    .rules-notice {
+      border: 1px solid rgba(165,232,50,.3);
+      border-left: 3px solid #a5e832;
+      background: rgba(165,232,50,.055);
+      padding: 18px 20px;
+      margin-bottom: 48px;
+      color: #c9d2ca;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    .rules-notice strong {
+      color: #a5e832;
+      display: block;
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      font-size: 11px;
+    }
+
+    .rules-section {
+      margin-top: 48px;
+    }
+
+    .rules-section-heading {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid rgba(255,255,255,.12);
+      margin-bottom: 18px;
+    }
+
+    .rules-section-number {
+      color: #a5e832;
+      font-size: 12px;
+      font-weight: 900;
+      letter-spacing: .1em;
+    }
+
+    .rules-section-heading h2 {
+      font-size: 19px;
+      margin: 0;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .04em;
+    }
+
+    .rule-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .rule-item {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 15px;
+      align-items: start;
+      padding: 17px 19px;
+      background: #111715;
+      border: 1px solid rgba(255,255,255,.065);
+      border-radius: 8px;
+      transition: border-color .2s ease, transform .2s ease;
+    }
+
+    .rule-item:hover {
+      border-color: rgba(165,232,50,.35);
+      transform: translateX(3px);
+    }
+
+    .rule-number {
+      color: #a5e832;
+      font-size: 13px;
+      font-weight: 900;
+      padding-top: 2px;
+    }
+
+    .rule-text {
+      color: #d7ded8;
+      font-size: 14px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .rules-source {
+      margin-top: 65px;
+      padding: 22px;
+      background: #111715;
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 8px;
+    }
+
+    .rules-source h2 {
+      font-size: 12px;
+      color: #a5e832;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      margin: 0 0 10px;
+    }
+
+    .rules-source p {
+      color: #aab4ad;
+      font-size: 13px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .rules-source a {
+      color: #a5e832;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    .rules-source a:hover {
+      text-decoration: underline;
+    }
+
+    .rules-footer {
+      border-top: 1px solid rgba(255,255,255,.08);
+      padding: 25px 20px;
+      text-align: center;
+      color: #68736b;
+      font-size: 11px;
+      letter-spacing: .08em;
+    }
+
+    @media (max-width: 600px) {
+      .rules-nav {
+        padding: 16px 20px;
+      }
+
+      .rules-container {
+        padding-top: 52px;
+      }
+
+      .rule-item {
+        grid-template-columns: 30px 1fr;
+        padding: 15px;
+        gap: 10px;
+      }
+
+      .rules-section-heading h2 {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body class="rules-page">
+
+  <header class="rules-nav">
+    <a class="rules-brand" href="./index.html">
+      GILLA COMPETITIVE
+      <span>FEDERATION</span>
+    </a>
+
+    <a class="rules-back" href="./index.html">
+      ← Back to GCF
+    </a>
+  </header>
+
+  <main class="rules-container">
+
+    <div class="rules-eyebrow">GCF Official Regulations / 01</div>
+
+    <h1 class="rules-heading">
+      Competitive<br>
+      <span>Rules.</span>
+    </h1>
+
+    <p class="rules-intro">
+      These regulations establish the standards for official GCF competitive
+      matches. All participating teams and players are expected to follow
+      these rules to maintain consistent, fair, and organized competition.
+    </p>
+
+    <div class="rules-notice">
+      <strong>Participant Notice</strong>
+      Players and teams participating in official GCF matches are responsible
+      for understanding and following the regulations listed on this page.
+    </div>
+
+    <!-- SECTION 01 -->
+    <section class="rules-section">
+      <div class="rules-section-heading">
+        <span class="rules-section-number">01</span>
+        <h2>Match Format</h2>
+      </div>
+
+      <div class="rule-list">
+        <article class="rule-item">
+          <span class="rule-number">01</span>
+          <p class="rule-text">
+            A standard match consists of one Monster versus four Runners.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">02</span>
+          <p class="rule-text">
+            Teams switch sides after their runs. The team with the longest
+            total survival time wins.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">03</span>
+          <p class="rule-text">
+            Each team must receive the same number of runs.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">04</span>
+          <p class="rule-text">
+            The default Monster is Grinner.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 02 -->
+    <section class="rules-section">
+      <div class="rules-section-heading">
+        <span class="rules-section-number">02</span>
+        <h2>Gameplay Rules</h2>
+      </div>
+
+      <div class="rule-list">
+        <article class="rule-item">
+          <span class="rule-number">05</span>
+          <p class="rule-text">
+            Punching is prohibited. Each punch adds 3 seconds to the
+            Runners' side.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">06</span>
+          <p class="rule-text">
+            After punching a Runner, the Monster must wait for the Runner
+            to get up and run for 2 seconds before chasing or killing them.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">07</span>
+          <p class="rule-text">
+            If the Monster punches a Runner and kills them before they get
+            up, 15 seconds are added to the Runners' side.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">08</span>
+          <p class="rule-text">
+            On Plant, Monsters may break doors but may not pick them up.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">09</span>
+          <p class="rule-text">
+            Ocular Migraine is not allowed.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 03 -->
+    <section class="rules-section">
+      <div class="rules-section-heading">
+        <span class="rules-section-number">03</span>
+        <h2>Fair Play & Eligibility</h2>
+      </div>
+
+      <div class="rule-list">
+        <article class="rule-item">
+          <span class="rule-number">10</span>
+          <p class="rule-text">
+            Cheats, hacks, or modifications that provide a competitive
+            advantage are prohibited.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">11</span>
+          <p class="rule-text">
+            Exploiting map glitches or going out of bounds is prohibited.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">12</span>
+          <p class="rule-text">
+            Only rostered players may participate. Rosters are limited
+            to a maximum of 8 players.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">13</span>
+          <p class="rule-text">
+            Players must use the Oculus account they registered with.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 04 -->
+    <section class="rules-section">
+      <div class="rules-section-heading">
+        <span class="rules-section-number">04</span>
+        <h2>Attendance & Interruptions</h2>
+      </div>
+
+      <div class="rule-list">
+        <article class="rule-item">
+          <span class="rule-number">14</span>
+          <p class="rule-text">
+            Players must be ready at match time. Being 10 minutes late
+            may result in a forfeit.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">15</span>
+          <p class="rule-text">
+            If a player disconnects early, notify the referee. The referee
+            decides whether a restart is appropriate.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 05 -->
+    <section class="rules-section">
+      <div class="rules-section-heading">
+        <span class="rules-section-number">05</span>
+        <h2>Conduct & Match Administration</h2>
+      </div>
+
+      <div class="rule-list">
+        <article class="rule-item">
+          <span class="rule-number">16</span>
+          <p class="rule-text">
+            Stream sniping and leaking room codes are prohibited.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">17</span>
+          <p class="rule-text">
+            Trash talk must not cross into harassment.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">18</span>
+          <p class="rule-text">
+            The referee records match times, and the referee's call is final.
+          </p>
+        </article>
+
+        <article class="rule-item">
+          <span class="rule-number">19</span>
+          <p class="rule-text">
+            Problems should be reported to GCF staff, preferably with a
+            video clip when available.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SOURCE -->
+    <section class="rules-source">
+      <h2>Regulation Source</h2>
+      <p>
+        These competitive rules are based on the regulations shared in the
+        GCF community Discord.
+        <br>
+        <a
+          href="https://discord.com/channels/1581079062833659937/1581475454496538675"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          View original Discord message →
+        </a>
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="rules-footer">
+    GILLA COMPETITIVE FEDERATION · OFFICIAL REGULATIONS
+  </footer>
+
+</body>
+</html>
